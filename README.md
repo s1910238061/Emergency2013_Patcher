@@ -12,7 +12,7 @@ For example:
 
 `D:\Games\Steam\steamapps\common\Emergency2013\bin.x86`
 
-Once you're in that folder, run the following command in PowerShell:
+Once you're in that folder, download the "Patch-Emergency.ps1" from this git repo and copy it into the bin.x86 folder.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\Patch-Emergency.ps1
