@@ -12,9 +12,28 @@ For example:
 
 `D:\Games\Steam\steamapps\common\Emergency2013\bin.x86`
 
-Once you're in that folder, download the "Patch-Emergency.ps1" and the "EmergencyPatcher.bat" from this git repo and copy it into the Emergency2013\bin.x86 folder.
-Then double click on the "EmergencyPatcher.bat" file, and it should automatically open a Powershell Window and patch your game.
-The whole script is open source; So you can check yourself that the .bat file is doing nothing other than opening the "Patch-Emergency.ps1" script where you can also look at the code here in the repo.
+
+## How to install
+
+1. Navigate to the folder containing the Emergency 2013 executable.
+
+   For example:
+
+   `D:\Games\Steam\steamapps\common\Emergency2013\bin.x86`
+
+2. Download these two files from this repository:
+   - `Patch-Emergency.ps1`
+   - `EmergencyPatcher.bat`
+
+3. Copy both files into the `bin.x86` folder.
+
+4. Double-click `EmergencyPatcher.bat` to start the patcher.
+
+The batch file automatically detects an available PowerShell installation and launches the PowerShell script, which then patches the game files.
+
+The whole thing is open source, so feel free to check the code yourself. The `.bat` file does nothing more than launch the `.ps1` script.
+
+
 
 If everything works correctly, the terminal window should have the following output:
 
