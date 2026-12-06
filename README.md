@@ -12,11 +12,9 @@ For example:
 
 `D:\Games\Steam\steamapps\common\Emergency2013\bin.x86`
 
-Once you're in that folder, download the "Patch-Emergency.ps1" from this git repo and copy it into the bin.x86 folder.
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Patch-Emergency.ps1
-```
+Once you're in that folder, download the "Patch-Emergency.ps1" and the "EmergencyPatcher.bat" from this git repo and copy it into the Emergency2013\bin.x86 folder.
+Then double click on the "EmergencyPatcher.bat" file, and it should automatically open a Powershell Window and patch your game.
+The whole script is open source; So you can check yourself that the .bat file is doing nothing other than opening the "Patch-Emergency.ps1" script where you can also look at the code here in the repo.
 
 If everything works correctly, the terminal window should have the following output:
 
